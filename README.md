@@ -119,5 +119,3 @@ See [`docs/testing.md`](docs/testing.md) for the full test strategy and coverage
 **ML:** faster-whisper (large-v3-turbo), BGE-M3, BM25Plus, ms-marco-MiniLM-L-6-v2 (reranker), EasyOCR, PySceneDetect, GPT-5-nano (segmentation titles), GPT-5-mini (summaries, Q&A, synthetic query generation)
 
 **Infrastructure:** PostgreSQL, Qdrant, RabbitMQ, Redis, MinIO, Docker Compose, ClearML
-
-(Note: in the event of YouTube URL submission not working in deployment, links will still work on localhost; Kaltura links will always work.)
